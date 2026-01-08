@@ -1,6 +1,30 @@
 # LAB 5 - AWS VPC, EC2 VÀ S3
 
+## 🚀 QUICK START
+
+### Tự động deploy bằng AWS CLI (Khuyên dùng!)
+
+```bash
+# Deploy toàn bộ lab trong 10-15 phút
+cd scripts
+chmod +x deploy-all.sh
+./deploy-all.sh
+
+# Clean up khi hoàn thành
+./cleanup-all.sh
+```
+
+📖 **Chi tiết:** Xem [CLI-GUIDE.md](CLI-GUIDE.md) và [scripts/README.md](scripts/README.md)
+
+---
+
 ## MỤC LỤC
+
+### 🎯 Cách thực hiện
+- **Option 1:** [Tự động bằng AWS CLI](#tự-động-bằng-aws-cli) ⚡ (Khuyên dùng)
+- **Option 2:** [Thủ công qua AWS Console](#hướng-dẫn-chi-tiết-ui) (Dưới đây)
+
+### 📚 Nội dung chi tiết
 1. [Giới thiệu](#giới-thiệu)
 2. [Yêu cầu chuẩn bị](#yêu-cầu-chuẩn-bị)
 3. [Phần 1: VPC và EC2](#phần-1-vpc-và-ec2)
@@ -13,6 +37,47 @@
 4. [Phần 2: Amazon S3](#phần-2-amazon-s3)
 5. [Troubleshooting](#troubleshooting)
 6. [Clean Up](#clean-up)
+
+---
+
+## TỰ ĐỘNG BẰNG AWS CLI
+
+### ⚡ Deploy nhanh (10-15 phút)
+
+Thay vì làm thủ công qua UI, bạn có thể tự động hóa toàn bộ với AWS CLI:
+
+```bash
+# 1. Configure AWS CLI
+aws configure
+
+# 2. Deploy toàn bộ
+cd scripts
+./deploy-all.sh
+
+# 3. Sau khi hoàn thành, clean up
+./cleanup-all.sh
+```
+
+### 📁 Files hướng dẫn
+
+- **[CLI-GUIDE.md](CLI-GUIDE.md)** - Hướng dẫn chi tiết từng lệnh AWS CLI
+- **[scripts/README.md](scripts/README.md)** - Hướng dẫn sử dụng scripts
+- **[scripts/deploy-all.sh](scripts/deploy-all.sh)** - Script tự động deploy
+- **[scripts/cleanup-all.sh](scripts/cleanup-all.sh)** - Script clean up
+
+### 💡 Ưu điểm CLI
+
+- ✅ Nhanh hơn (10-15 phút vs 2-3 giờ UI)
+- ✅ Tự động hóa hoàn toàn
+- ✅ Dễ reproduce và version control
+- ✅ Phù hợp cho production
+- ✅ Học được AWS CLI (quan trọng!)
+
+---
+
+## HƯỚNG DẪN CHI TIẾT (UI)
+
+Nếu bạn muốn làm thủ công qua AWS Console để hiểu rõ từng bước:
 
 ---
 
